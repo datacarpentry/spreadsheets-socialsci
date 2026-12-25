@@ -54,7 +54,7 @@ Recommended citation for the dataset: Woodhouse, Philip; Veldwisch, Gert Jan; Br
 
 4.  Variable list
 
-    - Variable name: key_ID Variable description: Added to provide a unique ID for each observation (the InstanceID field does this as well) Variable coding/values: Numeric values Range of values: 1-202
+    - Variable name: key_ID Variable description: Added to provide a unique ID for each observation (the InstanceID field does this as well) Variable coding/values: Numeric IDs ranging from 1 to 202. The 131 cases in this teaching dataset have unique IDs, with gaps in the sequence.
 
     - Variable name: village Variable description: Village name Variable coding / values: Text Range of values: God, Chirodzo, Ruaca
 
