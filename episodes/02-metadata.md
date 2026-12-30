@@ -35,7 +35,7 @@ The importance of documenting your data during the collection and analysis phase
 Metadata should not be contained in the data file itself.
 Unlike a table in a paper or a supplemental file, metadata (in the form of legends) should not be included in a data file since this information is not data, and including it can disrupt how computer programs interpret your data file.
 
-Rather, metadata should be stored as a separate file in the same directory as your data file, preferably in plain text format with a name that clearly associates it with your data file.
+Rather, metadata should be stored as a separate file in the same directory as your data file, preferably in plain text format with a name that clearly associates it with your data file. If you recorded cleaning or experiment notes in a separate tab of your workbook during data entry, export or copy those notes into a plain text metadata file (such as `README.txt` or `<dataset>_metadata.txt`) alongside your exported CSV data file so they remain linked for sharing and long-term preservation.
 However, out in the wild, you can find metadata in multiple file formats, from human but not machine-readable (such as PDF), to both human and machine-readable (XML or JSON).
 Because metadata files are free text format, they also allow you to encode comments, units, information about how null values are encoded, etc. that are important to document but can disrupt the formatting of your data file.
 
