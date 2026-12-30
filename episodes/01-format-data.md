@@ -141,8 +141,7 @@ what you did when Reviewer #3 asks for a different analysis, you should
   the original dataset, or you will never know where you started!
 - keep track of the steps you took in your clean up or analysis. You should track
   these steps as you would any step in an experiment. You can
-  do this in another text file, or a good option is to create a new tab in your spreadsheet
-  with your notes. This way the notes and data stay together.
+  do this in a separate plain text file (such as `README.txt`), or while actively working in a spreadsheet you can create a new tab for your notes so they stay alongside your data. When you finalize and export your data to CSV for analysis or archiving, move those notes into a separate plain text file (since CSV stores only one sheet per file) and give it a name that clearly links it to your data file.
 
 Put these principles in to practice today during the exercises.
 
@@ -235,7 +234,7 @@ This isn't good practice for two reasons:
 
 For these and other reasons, it is good practice to avoid creating new tabs to organize your spreadsheet data. 
 The next time you're entering data, and you go to create another tab or table, ask yourself if you could avoid adding this tab by adding another column to your original spreadsheet.
-You may, however, use a new tab to store notes about your data, such as steps you've taken to clean or manipulate your data.
+During active data entry or cleaning, you may use a separate tab to store notes about your data (such as cleaning steps) rather than mixing notes into your data sheet. However, spreadsheets are best used as a data-entry tool rather than for long-term storage: when you export your finalized table to CSV or TSV, save or copy those notes into a separate plain text file (for example, `dataset_notes.txt` or `README.txt`) in the same folder with a filename that clearly identifies the dataset it describes.
 
 Your data sheet might get very long over the course of the experiment.
 This makes it harder to enter data if you can't see your headers at the top of the spreadsheet.
@@ -369,7 +368,7 @@ In other words, treat a text cell as if it were a simple web form that can only 
 - Organize your data according to tidy data principles.
 - Record metadata in a separate plain text file.
 - Avoid using multiple tables within one spreadsheet.
-- Avoid spreading data across multiple tabs (but do use a new tab to record data cleaning or manipulations).
+- Avoid spreading data across multiple tabs (if you keep cleaning notes in a separate tab during data entry, move them to a separate plain text file when exporting to CSV).
 - Record zeros as zeros.
 - Use an appropriate null value to record missing data.
 - Don't use formatting to convey information or to make your spreadsheet look pretty.

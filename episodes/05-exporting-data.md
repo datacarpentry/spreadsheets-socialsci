@@ -62,6 +62,8 @@ To save a file you have opened in Excel in CSV format:
 
 An important note for backwards compatibility: you can open CSV files in Excel!
 
+Note that CSV and TSV files store only a single worksheet. If your workbook contains additional tabs—such as cleaning notes or metadata recorded during data entry—export or copy those notes into a separate plain text file (for example, `README.txt` or a companion `.txt`/`.csv` file) in the same folder, using a filename that clearly links it to your exported data file.
+
 ![](fig/excel-to-csv.png){alt='Saving an Excel file to CSV'}
 
 :::::::::::::::::::::::::::::::::::::::::  callout
